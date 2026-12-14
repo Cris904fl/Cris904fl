@@ -8,9 +8,9 @@ Desarrollador con **5+ años de experiencia** en desarrollo Full Stack, ingenier
 
 ## 🚀 Sobre mí
 
-- 💼 Desarrollador de Software en **Xcargo** — sistemas para logística y comercio exterior
+- 💼 Desarrollador de Software en **CCL**
 - 🎓 Tecnólogo en Análisis y Desarrollo de Sistemas de Información (SENA) · Ingeniería en Ciencia de Datos e IA en curso (2025–actualidad)
-- 🔭 Trabajo a diario con **.NET, C#, Blazor y PostgreSQL**
+- 🔭 Trabajo a diario con **.NET, C#, Blazor, Angular y PostgreSQL**
 - 📊 Experiencia en **ETL, Data Warehousing y dashboards con Power BI**
 - 🌱 Profundizando en arquitectura de software y buenas prácticas en el ecosistema .NET
 - 💬 Pregúntame sobre **C#, APIs REST, SQL y automatización con Python**
